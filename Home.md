@@ -79,6 +79,17 @@ The first parameter is the path to where to find the materials (where to search)
 
 If you are also using lombok you may need to use a separate module; see [Lombok-compatibility](https://github.com/oneMillionWorlds/TypedMaterials/wiki/Lombok-compatibility)
 
+## Non JME library materials
+
+If a 3rd party library is providing materials these can also be registered to generate java classes
+
+    typedMaterials {
+        ....
+        librarySearch("libraryNameMaterials", ".*libraryname.*", "com.libraryname.materials")
+    }
+
+The parameters are: task name, regex to select library, package to create materials in
+
 # Wrappers
 
 In addition to the typed Materials (e.g. UnshadedMaterial) there are also wrappers (e.g. UnshadedMaterialWrapper) these are useful if you are not constructing a material but obtaining one in annother way (e.g. using the getter on a material)
