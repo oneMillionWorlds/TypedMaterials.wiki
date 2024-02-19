@@ -30,12 +30,19 @@ And (where available on the material) including the documentation as a javadoc
 
 In the simplest case where you only want JME materials you can add the following to your build.gradle
 
-
+    buildscript{
+        repositories {
+            mavenCentral()
+        }
+        dependencies {
+            classpath "com.onemillionworlds:typed-materials:1.0.0"
+        }
+    }
     plugins {
         id 'java'
-        // other plugins
-        id 'com.onemillionworlds.typed-materials' version '1.0.0'
     }
+    
+    apply plugin: 'com.onemillionworlds.typed-materials'
 
     typedMaterials {
         jmeMaterials()
