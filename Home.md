@@ -97,7 +97,23 @@ This can be useful for projects that want to use mocking in their tests as the `
 
 # How does it work
 
-TypedMaterials scans the .j3md files (both locally and in dependencies) and synthesises classes based on the parameters in the MaterialParameters section of the definition. All classes are created in `src/main/generated` which is added to `source.Sets.main.java.srcs` in gradle.
+TypedMaterials scans the .j3md files (both locally and in dependencies) and synthesises classes based on the parameters in the MaterialParameters section of the definition. All classes are created in `src/main/generated/java` which is added to `source.Sets.main.java.srcs` in gradle.
+
+# Advanced config
+
+The location of the generated java classes can be configured
+
+    typedMaterials {
+        ...
+        generatedSourcesDir = 'src/main/somewhereelse/java'
+    }
+
+The name of the factory can be configured
+
+    typedMaterials {
+        ...
+        materialFactoryClass = 'com.company.MyFactoryClassName'
+    }
 
 # Requirements
 
