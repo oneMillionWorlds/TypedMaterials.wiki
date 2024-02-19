@@ -77,7 +77,7 @@ e.g. (if migrating from the old assets folder)
 
 The first parameter is the path to where to find the materials (where to search) and the second is the folder that is the root of the assets (which is used to figure out how much of the directories structure to snip off for the asset name).
 
-If you are also using lombok you may need to use a separate module
+If you are also using lombok you may need to use a separate module; see https://github.com/oneMillionWorlds/TypedMaterials/wiki/Lombok-compatibility
 
 # Wrappers
 
