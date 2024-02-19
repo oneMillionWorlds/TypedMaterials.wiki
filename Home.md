@@ -79,9 +79,6 @@ The first parameter is the path to where to find the materials (where to search)
 
 If you are also using lombok you may need to use a separate module
 
-TODO CHECK PLUGIN CONFIG
-TODO CHECK MAVEN CENTRAL
-
 # Wrappers
 
 In addition to the typed Materials (e.g. UnshadedMaterial) there are also wrappers (e.g. UnshadedMaterialWrapper) these are useful if you are not constructing a material but obtaining one in annother way (e.g. using the getter on a material)
