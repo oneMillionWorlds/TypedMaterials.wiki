@@ -34,15 +34,11 @@ In the simplest case where you only want JME materials you can add the following
         repositories {
             mavenCentral()
         }
-        dependencies {
-            classpath "com.onemillionworlds:typed-materials:1.0.0"
-        }
     }
     plugins {
         id 'java'
+        id 'com.onemillionworlds.typed-materials' version '1.1.0'
     }
-    
-    apply plugin: 'com.onemillionworlds.typed-materials'
 
     typedMaterials {
         jmeMaterials()
