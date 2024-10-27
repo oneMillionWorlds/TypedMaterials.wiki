@@ -81,8 +81,8 @@ import com.onemillionworlds.tasks.AssetConstants
         dependsOn 'copyTypedJarMaterialsFile'
         dependsOn 'copyTypedLocalMaterialsFile'
         assetFlatFiles = files(
-        "${buildDir}/typedMaterials/jmeMaterials/com_onemillionworlds_typedmaterials_assets.txt",
-        "${buildDir}/typedMaterials/localMaterials/com_onemillionworlds_typedmaterials_assets.txt")
+        "${layout.buildDirectory}/typedMaterials/jmeMaterials/com_onemillionworlds_typedmaterials_assets.txt",
+        "${layout.buildDirectory}/typedMaterials/localMaterials/com_onemillionworlds_typedmaterials_assets.txt")
         fullyQualifiedAssetsClass = 'com.myproject.assets.Assets'
         outputSourcesRoot = file("${projectDir}/src/main/generated/java")
     }
