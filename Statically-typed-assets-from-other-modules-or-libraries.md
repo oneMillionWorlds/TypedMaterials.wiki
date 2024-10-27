@@ -41,7 +41,7 @@ Note that the jarAssetsFile includes regexes to select the library and to select
 
 Create one gradle module that depends on all your other assets module (both local and library). For each one extract the `com_onemillionworlds_typedmaterials_assets.txt` file and create a AssetConstants task that takes each of these files as an input
 
-import com.onemillionworlds.tasks.AssetConstants
+    import com.onemillionworlds.tasks.AssetConstants
     
     plugins {
       id('java')
