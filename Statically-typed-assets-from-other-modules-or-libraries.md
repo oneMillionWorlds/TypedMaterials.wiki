@@ -61,7 +61,7 @@ import com.onemillionworlds.tasks.AssetConstants
     
         dependsOn sourceModule.tasks.named('processResources')
         from sourceModule.file(sourceFilePath) // Reference the file within the source module
-        into "${buildDir}/typedMaterials/localMaterials" // Destination folder in build directory
+        into "${layout.buildDirectory}/typedMaterials/localMaterials" // Destination folder in build directory
     }
     
     tasks.named('processResources') {
@@ -74,7 +74,7 @@ import com.onemillionworlds.tasks.AssetConstants
     
         dependsOn sourceModule.tasks.named('processResources')
         from sourceModule.file(sourceFilePath) // Reference the file within the source module
-        into "${buildDir}/typedMaterials/jmeMaterials" // Destination folder in build directory
+        into "${layout.buildDirectory}/typedMaterials/jmeMaterials" // Destination folder in build directory
     }
     
     tasks.register('generateAssetsConstant', AssetConstants) {
