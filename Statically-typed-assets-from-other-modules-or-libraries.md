@@ -81,8 +81,8 @@ Create one gradle module that depends on all your other assets module (both loca
         dependsOn 'copyTypedJarMaterialsFile'
         dependsOn 'copyTypedLocalMaterialsFile'
         assetFlatFiles = files(
-        "${layout.buildDirectory}/typedMaterials/jmeMaterials/com_onemillionworlds_typedmaterials_assets.txt",
-        "${layout.buildDirectory}/typedMaterials/localMaterials/com_onemillionworlds_typedmaterials_assets.txt")
+        "${layout.buildDirectory.get()}/typedMaterials/jmeMaterials/com_onemillionworlds_typedmaterials_assets.txt",
+        "${layout.buildDirectory.get()}/typedMaterials/localMaterials/com_onemillionworlds_typedmaterials_assets.txt")
         fullyQualifiedAssetsClass = 'com.myproject.assets.Assets'
         outputSourcesRoot = file("${projectDir}/src/main/generated/java")
     }
