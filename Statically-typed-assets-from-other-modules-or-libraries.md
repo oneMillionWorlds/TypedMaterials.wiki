@@ -61,7 +61,7 @@ Create one gradle module that depends on all your other assets module (both loca
     
         dependsOn sourceModule.tasks.named('processResources')
         from sourceModule.file(sourceFilePath) // Reference the file within the source module
-        into "${layout.buildDirectory}/typedMaterials/localMaterials" // Destination folder in build directory
+        into "${layout.buildDirectory.get()}/typedMaterials/localMaterials" // Destination folder in build directory
     }
     
     tasks.named('processResources') {
@@ -74,7 +74,7 @@ Create one gradle module that depends on all your other assets module (both loca
     
         dependsOn sourceModule.tasks.named('processResources')
         from sourceModule.file(sourceFilePath) // Reference the file within the source module
-        into "${layout.buildDirectory}/typedMaterials/jmeMaterials" // Destination folder in build directory
+        into "${layout.buildDirectory.get()}/typedMaterials/jmeMaterials" // Destination folder in build directory
     }
     
     tasks.register('generateAssetsConstant', AssetConstants) {
